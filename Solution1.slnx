@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="ConsoleApp1/1-4.csproj" />
+  <Project Path="ConsoleApp10/13.csproj" Id="ec1726b6-3230-40cb-9ea9-90f887d36d42" />
+  <Project Path="ConsoleApp11/14.csproj" Id="e48f6a16-a0d5-4102-8557-c1d09b2af4ba" />
+  <Project Path="ConsoleApp12/15.csproj" Id="5cc87d2d-0710-4b9d-8566-e544b7314490" />
+  <Project Path="ConsoleApp13/16.csproj" Id="020253a9-8b4c-4472-a1f0-d8ee3a41c37b" />
+  <Project Path="ConsoleApp14/17.csproj" Id="b2da05f2-6588-4f65-a21c-e8230b28f4b7" />
+  <Project Path="ConsoleApp2/5.csproj" />
+  <Project Path="ConsoleApp3/6.csproj" />
+  <Project Path="ConsoleApp4/7.csproj" />
+  <Project Path="ConsoleApp5/8.csproj" />
+  <Project Path="ConsoleApp6/9.csproj" />
+  <Project Path="ConsoleApp7/10.csproj" />
+  <Project Path="ConsoleApp8/11.csproj" />
+  <Project Path="ConsoleApp9/12.csproj" />
+</Solution>
